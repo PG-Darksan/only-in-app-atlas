@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>そのアプリにしかない機能大図鑑 | Microsoft Store・Google Play・App Store 唯一無二36選</title>
+  <meta name="description" content="Microsoft Store・Google Play・App Storeに公開中の名作・隠れた神アプリ36選から「代替不可能なそのアプリだけのキラー機能」を徹底比較・検索・診断・クイズで解説するWeb図鑑アーカイブ。">
+  <link rel="canonical" href="https://pg-darksan.github.io/only-in-app-atlas/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="そのアプリにしかない機能大図鑑 — ONLY-IN-APP ATLAS">
+  <meta property="og:description" content="Microsoft Store・Google Play・App Storeの「代替不可能なオンリーワン機能」36選を構造比較・診断・クイズで紐解く技術図鑑。">
+  <meta property="og:url" content="https://pg-darksan.github.io/only-in-app-atlas/">
+  <meta property="og:image" content="https://pg-darksan.github.io/only-in-app-atlas/assets/hero-instruments.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="そのアプリにしかない機能大図鑑 トップへ">
+        <img src="favicon.svg" alt="" class="brand-icon" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-title">そのアプリにしかない機能大図鑑</span>
+          <span class="brand-sub">ONLY-IN-APP ATLAS · 36 SPECIMENS</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="主要セクション">
+        <a href="#catalog">全36選図鑑</a>
+        <a href="#store-dna">3大ストア解剖</a>
+        <a href="#finder">最適アプリ診断</a>
+        <a href="#quiz">目利きクイズ</a>
+      </nav>
+
+      <div class="header-utilities">
+        <div class="header-counter-pill" title="累計来客数">
+          <span>累計来客</span>
+          <strong id="header-vc-total">—</strong>
+          <span>名</span>
+        </div>
+        <button type="button" id="header-saved-btn" class="header-saved-btn" aria-pressed="false">
+          <span>保存済み</span>
+          <span id="header-saved-count" class="header-saved-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Atlas Cover -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">MICROSOFT STORE · GOOGLE PLAY · APP STORE</p>
+          <h1 id="hero-heading" class="hero-title">
+            「この機能だけは、<br>他のどのアプリでも代われない」
+          </h1>
+          <p class="hero-lead">
+            無数のアプリがひしめく3大公式ストアから、OS固有の深部APIや専用ハードウェア、あるいは圧倒的な設計思想によって<strong>「そのアプリにしかない唯一無二のキラー機能」</strong>を実現した36本を厳選収録。仕組み・代替不可の理由・横並び比較までを1冊の技術図鑑にまとめました。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary" id="hero-cta-catalog">全36選の図鑑を見る</a>
+            <a href="#finder" class="btn btn-secondary" id="hero-cta-finder">3問で最適アプリ診断</a>
+            <a href="#quiz" class="btn btn-secondary" id="hero-cta-quiz">目利きクイズに挑戦</a>
+          </div>
+
+          <div class="hero-store-index" role="group" aria-label="ストア別収録数ショートカット">
+            <button type="button" class="store-index-item" data-jump-store="microsoft">
+              <span class="store-index-label"><span class="store-dot is-microsoft"></span>Microsoft Store</span>
+              <span class="store-index-count">12<span class="visitor-metric-unit">選</span></span>
+              <span class="store-index-sub">Windowsシェル・DWM・DDC/CI</span>
+            </button>
+            <button type="button" class="store-index-item" data-jump-store="google">
+              <span class="store-index-label"><span class="store-dot is-google"></span>Google Play</span>
+              <span class="store-index-count">12<span class="visitor-metric-unit">選</span></span>
+              <span class="store-index-sub">非Root API・通知壁・Linux環境</span>
+            </button>
+            <button type="button" class="store-index-item" data-jump-store="apple">
+              <span class="store-index-label"><span class="store-dot is-apple"></span>App Store</span>
+              <span class="store-index-count">12<span class="visitor-metric-unit">選</span></span>
+              <span class="store-index-sub">Metal・LiDAR・Neural Engine</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual-col">
+          <figure class="hero-plate">
+            <img src="assets/hero-instruments.jpg" alt="精密なスタイラス、フェーダー、透過カード、光学レンズ、ワイヤーフレーム立体を描いた図鑑イラスト" width="1280" height="720" loading="eager">
+            <figcaption>
+              <span>FIG. 00 — 3大ストア固有の設計器具とインターフェース標本</span>
+              <span class="mono">VOL. 01 / 2026</span>
+            </figcaption>
+          </figure>
+
+          <!-- Live Visitor Counter Widget (Hero) -->
+          <section class="visitor-card" aria-label="来客数カウンター">
+            <div class="visitor-card-head">
+              <span class="visitor-card-title">来客数カウンター / VISITOR TELEMETRY</span>
+              <span class="vc-status">
+                <span id="vc-status-dot" class="vc-dot" aria-hidden="true"></span>
+                <span id="vc-status-note">集計中...</span>
+              </span>
+            </div>
+            <div class="visitor-metrics">
+              <div class="visitor-metric">
+                <span class="visitor-metric-label">累計来客数</span>
+                <span id="vc-hero-total" class="visitor-metric-value">—</span><span class="visitor-metric-unit">人</span>
+              </div>
+              <div class="visitor-metric">
+                <span class="visitor-metric-label">本日の来客 (JST)</span>
+                <span id="vc-hero-today" class="visitor-metric-value">—</span><span class="visitor-metric-unit">人</span>
+              </div>
+              <div class="visitor-metric">
+                <span class="visitor-metric-label">あなたの訪問</span>
+                <span id="vc-hero-personal" class="visitor-metric-value">1</span><span class="visitor-metric-unit">回目</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Primary Advertisement Banner: HisatorNotebook -->
+    <aside class="sponsor-band" aria-label="スポンサー広告 HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-wrap">
+            <img src="assets/hisator-logo.png" alt="HisatorNotebook 公式ロゴ" width="78" height="78">
+          </div>
+
+          <div class="sponsor-body">
+            <div class="sponsor-eyebrow">
+              <span class="pr-tag">PR / SPONSORED</span>
+              <span class="sponsor-domain">hisator-notebook.com · Windows / Android</span>
+            </div>
+            <h2 class="sponsor-title">HisatorNotebook — マップもノートも動画も、AIも自動化も1つに。</h2>
+            <p class="sponsor-desc">
+              マインドマップ・自由ノート・PDF・動画編集を2〜4画面分割で統合。Gemini・ChatGPT・ClaudeをAPIキー不要で使えるうえ、画像認識＆OCR分岐オートクリッカー、無音カメラ、317資格試験対策、1文字毎の自動保存＆復元センターまで搭載した「全部入り」ワークスペース。
+            </p>
+            <div class="sponsor-chips">
+              <span class="sponsor-chip">Gemini / ChatGPT / Claude APIキー不要</span>
+              <span class="sponsor-chip">2〜4画面分割＆マウスジェスチャー</span>
+              <span class="sponsor-chip">OCR分岐オートクリッカー</span>
+              <span class="sponsor-chip">Windows・Android 自動マージ同期</span>
+              <span class="sponsor-chip">Free / Pro / Max</span>
+            </div>
+          </div>
+
+          <div class="sponsor-cta-col">
+            <a href="https://hisator-notebook.com/" target="_blank" rel="noopener noreferrer sponsored" id="sponsor-primary-cta" class="btn btn-sponsor">
+              公式サイトを見る ↗
+            </a>
+            <span class="sponsor-cta-note">hisator-notebook.com へ移動</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main 36-App Encyclopedia Catalog -->
+    <section id="catalog" class="section-block" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">CATALOG · 36 IRREPLACEABLE APPS</p>
+            <h2 id="catalog-heading" class="section-title">3大ストア「唯一無二の機能」標本カタログ</h2>
+            <p class="section-lead">ストア・カテゴリ・価格形態・キーワードで即座に絞り込み。気になるアプリは最大3本まで横並び比較できます。</p>
+          </div>
+        </div>
+
+        <div class="catalog-controls" role="region" aria-label="カタログ検索と絞り込み">
+          <!-- Store Filter Tabs -->
+          <div class="store-tabs" id="store-tabs" role="tablist" aria-label="ストア選択">
+            <button type="button" class="store-tab is-active" data-store="all" role="tab" aria-selected="true">
+              <span>全ストア</span>
+              <span class="store-tab-count" id="count-all">36</span>
+            </button>
+            <button type="button" class="store-tab" data-store="microsoft" role="tab" aria-selected="false">
+              <span class="store-dot is-microsoft"></span>
+              <span>Microsoft Store</span>
+              <span class="store-tab-count" id="count-microsoft">12</span>
+            </button>
+            <button type="button" class="store-tab" data-store="google" role="tab" aria-selected="false">
+              <span class="store-dot is-google"></span>
+              <span>Google Play</span>
+              <span class="store-tab-count" id="count-google">12</span>
+            </button>
+            <button type="button" class="store-tab" data-store="apple" role="tab" aria-selected="false">
+              <span class="store-dot is-apple"></span>
+              <span>App Store</span>
+              <span class="store-tab-count" id="count-apple">12</span>
+            </button>
+          </div>
+
+          <!-- Search + Price + Sort -->
+          <div class="filter-toolbar">
+            <div class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="catalog-search" class="sr-only">アプリ名・独自機能・OS技術で検索</label>
+              <input id="catalog-search" type="search" class="search-input" placeholder="アプリ名・機能・技術で検索（例: LiDAR, OCR, 非Root, 輝度, 通知, Git）" autocomplete="off">
+              <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="検索をクリア">×</button>
+            </div>
+
+            <label for="price-filter" class="sr-only">価格形態で絞り込み</label>
+            <select id="price-filter" class="select-control">
+              <option value="all">価格形態：すべて</option>
+              <option value="free">無料・OSS</option>
+              <option value="paid">買い切り中心</option>
+              <option value="freemium">フリーミアム / 課金あり</option>
+            </select>
+
+            <label for="sort-select" class="sr-only">並び順</label>
+            <select id="sort-select" class="select-control">
+              <option value="code">並び順：図鑑番号 (NO.01〜)</option>
+              <option value="rarity">並び順：唯一無二度が高い順</option>
+              <option value="osDepth">並び順：OS深部活用度が高い順</option>
+              <option value="ease">並び順：導入の手軽さ順</option>
+            </select>
+
+            <button type="button" id="only-saved-toggle" class="icon-toggle-btn" aria-pressed="false">
+              ★ 保存済みのみ
+            </button>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="category-pills" id="category-pills" role="group" aria-label="カテゴリ絞り込み"></div>
+        </div>
+
+        <div class="catalog-meta-row">
+          <div>該当標本：<strong id="result-count">36</strong> / 36 アプリ</div>
+          <button type="button" id="reset-filters-btn" class="reset-link-btn" hidden>絞り込みをリセット</button>
+        </div>
+
+        <div id="app-grid" class="app-grid" aria-live="polite"></div>
+
+        <!-- Mid-Page Compact PR Strip -->
+        <aside class="mid-sponsor-strip" aria-label="スポンサー紹介 HisatorNotebook">
+          <div class="mid-sponsor-left">
+            <img src="assets/hisator-logo.png" alt="HisatorNotebook アイコン" width="48" height="48">
+            <div>
+              <p class="mid-sponsor-title"><span class="pr-tag-light">PR</span>HisatorNotebook — 「調べる・まとめる・自動化する」を1つのアプリで</p>
+              <p class="mid-sponsor-sub">Windowsのマウスジェスチャー・縦長自動スクロールPDF保存・Androidの無音カメラ＆交通系ICカード読取まで。無料プランからすぐ試せます。</p>
+            </div>
+          </div>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="noopener noreferrer sponsored" id="sponsor-mid-cta" class="btn btn-accent btn-sm">
+            hisator-notebook.com を開く ↗
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Store DNA 3-Column Comparison -->
+    <section id="store-dna" class="section-block" aria-labelledby="dna-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">ECOSYSTEM ANATOMY</p>
+            <h2 id="dna-heading" class="section-title">なぜ「そのストアにしかない機能」が生まれるのか？</h2>
+            <p class="section-lead">同じ「便利アプリ」でも、OSの権限設計とハードウェア統合方針の違いが、まったく異なる独自機能を生み出しています。</p>
+          </div>
+        </div>
+
+        <div id="dna-grid" class="dna-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3-Step Interactive App Finder -->
+    <section id="finder" class="section-block" aria-labelledby="finder-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">INTERACTIVE DIAGNOSTIC</p>
+            <h2 id="finder-heading" class="section-title">あなたに刺さる「唯一無二アプリ」3問診断</h2>
+            <p class="section-lead">お使いの環境・今の目的・好みのタイプを選ぶと、全36選の中から最も相性の良い3本を即座に抽出します。</p>
+          </div>
+        </div>
+
+        <div class="finder-panel">
+          <div class="finder-steps">
+            <div>
+              <span class="finder-step-label">STEP 01 / PLATFORM</span>
+              <h3 class="finder-step-title">主に使っている端末は？</h3>
+              <div class="finder-options" data-finder-group="platform">
+                <button type="button" class="finder-opt is-selected" data-value="all">複数OS・どれでも知りたい</button>
+                <button type="button" class="finder-opt" data-value="microsoft">Windows PC（Microsoft Store）</button>
+                <button type="button" class="finder-opt" data-value="google">Android（Google Play）</button>
+                <button type="button" class="finder-opt" data-value="apple">iPhone / iPad（App Store）</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="finder-step-label">STEP 02 / GOAL</span>
+              <h3 class="finder-step-title">一番手に入れたい体験は？</h3>
+              <div class="finder-options" data-finder-group="goal">
+                <button type="button" class="finder-opt is-selected" data-value="automation">面倒な作業の自動化・OS強化</button>
+                <button type="button" class="finder-opt" data-value="creative">創作・撮影・音・3Dスキャン</button>
+                <button type="button" class="finder-opt" data-value="knowledge">思考整理・ノート・タスク・執筆</button>
+                <button type="button" class="finder-opt" data-value="daily">毎日の快適化・通知・移動・健康</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="finder-step-label">STEP 03 / PREFERENCE</span>
+              <h3 class="finder-step-title">どんな性格のアプリが好き？</h3>
+              <div class="finder-options" data-finder-group="style">
+                <button type="button" class="finder-opt is-selected" data-value="instant">導入が手軽ですぐ感動できる</button>
+                <button type="button" class="finder-opt" data-value="deep">設定を追い込むほど最強になる玄人系</button>
+                <button type="button" class="finder-opt" data-value="free">まずは無料・OSSから試したい</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="finder-results">
+            <h3 class="finder-results-title">診断結果：今のあなたにおすすめの唯一無二アプリ TOP 3</h3>
+            <div id="finder-cards" class="finder-cards"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Question Interactive Quiz -->
+    <section id="quiz" class="section-block" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">CURATOR QUIZ · 6 QUESTIONS</p>
+            <h2 id="quiz-heading" class="section-title">オンリーワン機能・目利きクイズ</h2>
+            <p class="section-lead">実在する「そのアプリだけの異次元機能」の説明から、該当する公式ストアアプリを当ててみましょう。</p>
+          </div>
+        </div>
+
+        <div id="quiz-shell" class="quiz-shell" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Comparison Dock -->
+  <div id="compare-dock" class="compare-dock" role="region" aria-label="アプリ比較トレイ">
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <div class="compare-dock-actions">
+      <button type="button" id="compare-clear-btn" class="btn-dock-clear">クリア</button>
+      <button type="button" id="compare-open-btn" class="btn btn-accent btn-sm">横並び比較を開く</button>
+    </div>
+  </div>
+
+  <!-- App Detail Dossier Modal -->
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div id="detail-modal-header-content"></div>
+        <button type="button" class="modal-close-btn" data-close-modal="detail-modal" aria-label="詳細を閉じる">×</button>
+      </div>
+      <div id="detail-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Comparison Modal -->
+  <div id="compare-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
+    <div class="modal-dialog is-wide">
+      <div class="modal-head">
+        <div>
+          <p class="section-kicker" style="margin-bottom:2px;">SIDE-BY-SIDE COMPARISON</p>
+          <h2 id="compare-modal-title" class="section-title" style="font-size:22px;">唯一無二機能・横並び比較表</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="compare-modal" aria-label="比較表を閉じる">×</button>
+      </div>
+      <div id="compare-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Editorial Footer with Persistent Visitor Counter & HisatorNotebook Partner Link -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand-title">そのアプリにしかない機能大図鑑</h2>
+          <p class="footer-desc">
+            Microsoft Store・Google Play・App Storeで公開されている名作・隠れた実力派アプリから、代替不可能な設計と技術を記録する個人運営のWeb技術アーカイブです。各ストアの仕様・価格・対応OSは随時更新されるため、導入時は公式ストアページをご確認ください。
+          </p>
+          <div class="footer-partner-box">
+            <img src="assets/hisator-logo.png" alt="HisatorNotebook" width="40" height="40">
+            <div>
+              <div style="font-size:11px;color:var(--ink-muted);"><span class="pr-tag-light">PR / PARTNER</span>公式サイト広告</div>
+              <a href="https://hisator-notebook.com/" target="_blank" rel="noopener noreferrer sponsored" class="footer-partner-link">
+                HisatorNotebook（hisator-notebook.com）— マップ・ノート・動画・AI・自動化を1つに ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Visitor Counter Telemetry -->
+        <div class="visitor-card" aria-label="フッター来客数カウンター">
+          <div class="visitor-card-head">
+            <span class="visitor-card-title">ARCHIVE VISITOR COUNTER</span>
+            <span class="vc-status">
+              <span id="footer-vc-dot" class="vc-dot" aria-hidden="true"></span>
+              <span id="footer-vc-note">集計中...</span>
+            </span>
+          </div>
+          <div class="visitor-metrics">
+            <div class="visitor-metric">
+              <span class="visitor-metric-label">累計来客数</span>
+              <span id="footer-vc-total" class="visitor-metric-value">—</span><span class="visitor-metric-unit">人</span>
+            </div>
+            <div class="visitor-metric">
+              <span class="visitor-metric-label">本日の来客 (JST)</span>
+              <span id="footer-vc-today" class="visitor-metric-value">—</span><span class="visitor-metric-unit">人</span>
+            </div>
+            <div class="visitor-metric">
+              <span class="visitor-metric-label">あなたの訪問</span>
+              <span id="footer-vc-personal" class="visitor-metric-value">1</span><span class="visitor-metric-unit">回目</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Only-in-App Atlas (PG-Darksan) · Published on GitHub Pages</span>
+        <span>※ 記載の各アプリ名・商標はそれぞれの開発元・権利者に帰属します</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="counter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
