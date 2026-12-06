@@ -634,7 +634,7 @@
         <p class="section-kicker" style="margin-bottom:6px;">QUIZ RESULT</p>
         <h3 class="quiz-question" style="margin-bottom:10px;">スコア：${qState.score} / ${total} 問正解 — 称号「${escapeHtml(rank)}」</h3>
         <p style="margin:0 0 20px;color:var(--ink-secondary);font-size:14px;">
-          3大ストアには、OSの仕組みや専用センサーを極限まで活かした唯一無二のアプリがまだまだ眠っています。気になる標本をカタログから掘り下げてみてください。
+          OSの仕組みや専用センサーを活かしたアプリはまだ多い。カタログで気になる標本を確認
         </p>
         <div class="quiz-footer-actions">
           <button type="button" class="btn btn-primary btn-sm" id="quiz-restart-btn">もう一度挑戦する</button>
