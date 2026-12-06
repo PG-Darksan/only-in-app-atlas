@@ -638,7 +638,7 @@
         </p>
         <div class="quiz-footer-actions">
           <button type="button" class="btn btn-primary btn-sm" id="quiz-restart-btn">もう一度挑戦する</button>
-          <a href="#catalog" class="btn btn-secondary btn-sm">全36選カタログへ戻る</a>
+          <a href="#catalog" class="btn btn-secondary btn-sm">全35選カタログへ戻る</a>
         </div>
       `;
 

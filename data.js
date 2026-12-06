@@ -55,7 +55,7 @@ window.APP_ATLAS_DATA = {
   ],
 
   apps: [
-    /* ===================== MICROSOFT STORE (NO.01 - NO.12) ===================== */
+    /* ===================== MICROSOFT STORE (NO.01 - NO.11) ===================== */
     {
       id: "powertoys",
       code: "NO.01",
@@ -331,37 +331,11 @@ window.APP_ATLAS_DATA = {
       tags: ["DDC/CI", "外付けモニター輝度", "マルチディスプレイ", "ハードウェア制御"],
       url: "https://apps.microsoft.com/detail/9pljwwscttqf"
     },
-    {
-      id: "hisator-notebook",
-      code: "NO.12",
-      name: "HisatorNotebook",
-      developer: "HisatorNotebook Team",
-      store: "microsoft",
-      category: "knowledge",
-      categoryLabel: "知識・ノート・思考",
-      priceType: "freemium",
-      priceLabel: "無料 / Pro / Max",
-      killerTitle: "マインドマップ×自由ノート×動画編集×OCR分岐オートクリッカー統合空間",
-      killerSummary:
-        "マインドマップ・自由ノート・PDF・動画編集を2〜4画面分割で同時展開し、APIキー不要のマルチAI(Gemini・ChatGPT・Claude)、画像認識/OCR分岐オートクリッカーまで1アプリに統合",
-      whyUnique:
-        "ノート・動画編集・デスクトップRPA・マルチAI・縦長ページ自動スクロール→右綴じPDF保存・1文字毎の自動保存とWindowsごみ箱バックアップを同一空間で連携。Windows版とAndroid版(無音カメラ・ICカード読取等)で自動マージ同期も可能",
-      techMechanism: "2〜4ペイン分割＋ミニウィンドウ化 / マウスジェスチャー / OCR＆画像認識カード型RPA / 自動マージ同期",
-      vsAlternative:
-        "通常はノートアプリ・動画編集ソフト・自動化ツール・AIチャット・試験対策アプリを5つ以上行き来する。思考からリサーチ・自動化・資料化まで1画面で完結する",
-      bestFor: "調べもの・図解ノート・自動化・資格勉強を1つのワークスペースへ集約したい人",
-      rarityScore: 97,
-      osDepthScore: 93,
-      easeScore: 90,
-      tags: ["マインドマップ×動画", "APIキー不要AI", "OCRオートクリッカー", "Windows/Android"],
-      url: "https://hisator-notebook.com/",
-      featuredPartner: true
-    },
 
-    /* ===================== GOOGLE PLAY (NO.13 - NO.24) ===================== */
+    /* ===================== GOOGLE PLAY (NO.12 - NO.23) ===================== */
     {
       id: "tasker",
-      code: "NO.13",
+      code: "NO.12",
       name: "Tasker",
       developer: "joaomgcd",
       store: "google",
@@ -386,7 +360,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "shizuku",
-      code: "NO.14",
+      code: "NO.13",
       name: "Shizuku",
       developer: "RikkaApps",
       store: "google",
@@ -411,7 +385,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "niagara-launcher",
-      code: "NO.15",
+      code: "NO.14",
       name: "Niagara Launcher",
       developer: "Peter Huber",
       store: "google",
@@ -436,7 +410,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "termux",
-      code: "NO.16",
+      code: "NO.15",
       name: "Termux",
       developer: "Fredrik Fornwall / Termux",
       store: "google",
@@ -461,7 +435,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "macrodroid",
-      code: "NO.17",
+      code: "NO.16",
       name: "MacroDroid",
       developer: "ArloSoft",
       store: "google",
@@ -486,7 +460,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "wavelet",
-      code: "NO.18",
+      code: "NO.17",
       name: "Wavelet",
       developer: "pittvandewitt",
       store: "google",
@@ -511,7 +485,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "kde-connect",
-      code: "NO.19",
+      code: "NO.18",
       name: "KDE Connect",
       developer: "KDE Community",
       store: "google",
@@ -536,7 +510,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "phyphox",
-      code: "NO.20",
+      code: "NO.19",
       name: "phyphox",
       developer: "RWTH Aachen University",
       store: "google",
@@ -561,7 +535,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "photopills",
-      code: "NO.21",
+      code: "NO.20",
       name: "PhotoPills",
       developer: "PhotoPills",
       store: "google",
@@ -586,7 +560,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "foldersync",
-      code: "NO.22",
+      code: "NO.21",
       name: "FolderSync",
       developer: "Tacit Dynamics",
       store: "google",
@@ -611,7 +585,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "sd-maid-se",
-      code: "NO.23",
+      code: "NO.22",
       name: "SD Maid SE",
       developer: "darken",
       store: "google",
@@ -636,7 +610,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "buzzkill",
-      code: "NO.24",
+      code: "NO.23",
       name: "BuzzKill",
       developer: "Sam Ruston",
       store: "google",
@@ -660,10 +634,10 @@ window.APP_ATLAS_DATA = {
       url: "https://play.google.com/store/apps/details?id=com.samruston.buzzkill"
     },
 
-    /* ===================== APP STORE (NO.25 - NO.36) ===================== */
+    /* ===================== APP STORE (NO.24 - NO.35) ===================== */
     {
       id: "procreate",
-      code: "NO.25",
+      code: "NO.24",
       name: "Procreate",
       developer: "Savage Interactive Pty Ltd",
       store: "apple",
@@ -688,7 +662,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "halide-mark-ii",
-      code: "NO.26",
+      code: "NO.25",
       name: "Halide Mark II",
       developer: "Lux Optics Incorporated",
       store: "apple",
@@ -713,7 +687,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "lumafusion",
-      code: "NO.27",
+      code: "NO.26",
       name: "LumaFusion",
       developer: "Luma Touch LLC",
       store: "apple",
@@ -738,7 +712,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "spectre-camera",
-      code: "NO.28",
+      code: "NO.27",
       name: "Spectre Camera",
       developer: "Lux Optics Incorporated",
       store: "apple",
@@ -763,7 +737,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "polycam",
-      code: "NO.29",
+      code: "NO.28",
       name: "Polycam",
       developer: "Polycam Inc.",
       store: "apple",
@@ -788,7 +762,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "flighty",
-      code: "NO.30",
+      code: "NO.29",
       name: "Flighty",
       developer: "Flighty Inc.",
       store: "apple",
@@ -813,7 +787,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "things-3",
-      code: "NO.31",
+      code: "NO.30",
       name: "Things 3",
       developer: "Cultured Code GmbH & Co. KG",
       store: "apple",
@@ -838,7 +812,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "drafts",
-      code: "NO.32",
+      code: "NO.31",
       name: "Drafts",
       developer: "Agile Tortoise",
       store: "apple",
@@ -863,7 +837,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "loopy-pro",
-      code: "NO.33",
+      code: "NO.32",
       name: "Loopy Pro",
       developer: "A Tasty Pixel",
       store: "apple",
@@ -888,7 +862,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "working-copy",
-      code: "NO.34",
+      code: "NO.33",
       name: "Working Copy",
       developer: "Anders Borum",
       store: "apple",
@@ -913,7 +887,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "a-shell",
-      code: "NO.35",
+      code: "NO.34",
       name: "a-Shell",
       developer: "Nicolas Holzschuch",
       store: "apple",
@@ -938,7 +912,7 @@ window.APP_ATLAS_DATA = {
     },
     {
       id: "gentler-streak",
-      code: "NO.36",
+      code: "NO.35",
       name: "Gentler Streak",
       developer: "Gentler Stories LLC",
       store: "apple",
@@ -1003,14 +977,6 @@ window.APP_ATLAS_DATA = {
       answerIndex: 1,
       appId: "flighty",
       explanation: "Flightyは「Where's My Plane?」で搭乗機体の前便遅延をリアルタイムに追跡し、Dynamic IslandやLive Activitiesへ最速で表示する"
-    },
-    {
-      id: "q6",
-      prompt: "マインドマップ・自由ノート・PDF・動画編集を2〜4画面分割で同時展開し、APIキー不要のマルチAIや画像認識/OCR分岐オートクリッカーまで1本に集約したアプリは？",
-      options: ["Microsoft Journal", "DevToys", "HisatorNotebook", "Files App"],
-      answerIndex: 2,
-      appId: "hisator-notebook",
-      explanation: "HisatorNotebook(hisator-notebook.com)はWindows/Android対応で、ノート・動画編集・マルチAI・OCR分岐オートクリッカー・資格試験対策を1アプリに統合している"
     }
   ]
 };
