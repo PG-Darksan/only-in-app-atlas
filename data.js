@@ -329,7 +329,7 @@ window.APP_ATLAS_DATA = {
       osDepthScore: 96,
       easeScore: 95,
       tags: ["DDC/CI", "外付けモニター輝度", "マルチディスプレイ", "ハードウェア制御"],
-      url: "https://apps.microsoft.com/detail/9pljwwscttqf"
+      url: "https://apps.microsoft.com/detail/9pljwwsv01lk"
     },
 
     /* ===================== GOOGLE PLAY (NO.12 - NO.23) ===================== */
